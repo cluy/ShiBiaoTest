@@ -1,0 +1,14 @@
+{
+  "media": [
+    {
+      "name": "icon",
+      "type": "svg",
+      "src": "media/icon.svg"
+    },
+    {
+      "name": "startIcon",
+      "type": "svg",
+      "src": "media/startIcon.svg"
+    }
+  ]
+}

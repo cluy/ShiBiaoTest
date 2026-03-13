@@ -1,0 +1,112 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "学前儿童计算练习应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "学前儿童计算练习应用"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "算术小达人"
+    },
+    {
+      "name": "app_title",
+      "value": "算术小达人"
+    },
+    {
+      "name": "start_practice",
+      "value": "开始练习"
+    },
+    {
+      "name": "wrong_book",
+      "value": "错题本"
+    },
+    {
+      "name": "select_count",
+      "value": "选择题目数量"
+    },
+    {
+      "name": "question_count",
+      "value": "道题"
+    },
+    {
+      "name": "submit_answer",
+      "value": "提交答案"
+    },
+    {
+      "name": "next_question",
+      "value": "下一题"
+    },
+    {
+      "name": "finish_practice",
+      "value": "完成练习"
+    },
+    {
+      "name": "correct",
+      "value": "回答正确！"
+    },
+    {
+      "name": "wrong",
+      "value": "回答错误"
+    },
+    {
+      "name": "correct_answer",
+      "value": "正确答案"
+    },
+    {
+      "name": "your_answer",
+      "value": "你的答案"
+    },
+    {
+      "name": "practice_result",
+      "value": "练习结果"
+    },
+    {
+      "name": "total_questions",
+      "value": "总题数"
+    },
+    {
+      "name": "correct_count",
+      "value": "正确数"
+    },
+    {
+      "name": "wrong_count",
+      "value": "错误数"
+    },
+    {
+      "name": "back_home",
+      "value": "返回首页"
+    },
+    {
+      "name": "no_wrong_questions",
+      "value": "暂无错题，继续加油！"
+    },
+    {
+      "name": "practice_again",
+      "value": "再练一次"
+    },
+    {
+      "name": "clear_group",
+      "value": "清空此组"
+    },
+    {
+      "name": "progress",
+      "value": "进度"
+    },
+    {
+      "name": "current_score",
+      "value": "当前得分"
+    },
+    {
+      "name": "great_job",
+      "value": "太棒了！全部答对！"
+    },
+    {
+      "name": "keep_trying",
+      "value": "继续努力！"
+    }
+  ]
+}

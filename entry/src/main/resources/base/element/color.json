@@ -1,0 +1,52 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "primary_color",
+      "value": "#FF6B6B"
+    },
+    {
+      "name": "secondary_color",
+      "value": "#4ECDC4"
+    },
+    {
+      "name": "accent_color",
+      "value": "#FFE66D"
+    },
+    {
+      "name": "correct_color",
+      "value": "#2ECC71"
+    },
+    {
+      "name": "wrong_color",
+      "value": "#E74C3C"
+    },
+    {
+      "name": "text_primary",
+      "value": "#333333"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#666666"
+    },
+    {
+      "name": "background_color",
+      "value": "#F5F5F5"
+    },
+    {
+      "name": "card_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "button_gradient_start",
+      "value": "#FF6B6B"
+    },
+    {
+      "name": "button_gradient_end",
+      "value": "#FF8E8E"
+    }
+  ]
+}

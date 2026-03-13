@@ -1,0 +1,37 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {
+  },
+  "buildOptionSet": [
+    {
+      "name": "release",
+      "arkOptions": {
+        "obfuscation": {
+          "ruleOptions": {
+            "enable": false
+          }
+        }
+      }
+    }
+  ],
+  "targets": [
+    {
+      "name": "default",
+      "runtimeOS": "HarmonyOS"
+    },
+    {
+      "name": "uat",
+      "runtimeOS": "HarmonyOS",
+      "resourceScope": [
+        "resources_uat"
+      ]
+    },
+    {
+      "name": "prd",
+      "runtimeOS": "HarmonyOS",
+      "resourceScope": [
+        "resources_prd"
+      ]
+    }
+  ]
+}
