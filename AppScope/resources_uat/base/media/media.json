@@ -1,0 +1,9 @@
+{
+  "media": [
+    {
+      "name": "app_icon",
+      "type": "svg",
+      "src": "media/app_icon.svg"
+    }
+  ]
+}

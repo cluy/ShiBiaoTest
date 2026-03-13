@@ -1,0 +1,13 @@
+{
+  "name": "mathpractice",
+  "version": "1.0.0",
+  "description": "学前儿童计算练习应用",
+  "main": "",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ohos/hvigor-ohos-plugin": "6.0.0",
+    "@ohos/hvigor": "6.0.0"
+  },
+  "modelVersion": "6.0.0"
+}
