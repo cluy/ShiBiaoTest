@@ -1,0 +1,19 @@
+{
+  "font": {
+    "size": {
+      "small": 14,
+      "normal": 16,
+      "large": 20,
+      "xlarge": 24,
+      "xxlarge": 32
+    }
+  },
+  "color": {
+    "primary": "#FF8C42",
+    "secondary": "#6BCB77",
+    "accent": "#4D96FF",
+    "background": "#FFF9E6",
+    "correct": "#6BCB77",
+    "wrong": "#FF6B6B"
+  }
+}
