@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "学前儿童计算练习"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "快乐算数"
+    },
+    {
+      "name": "app_name",
+      "value": "快乐算数"
+    }
+  ]
+}
